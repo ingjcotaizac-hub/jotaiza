@@ -37,6 +37,108 @@
 
   <!-- Hoja de Estilos -->
   <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Datos estructurados Schema.org (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://jotaiza.com/#website",
+        "url": "https://jotaiza.com/",
+        "name": "JOTAIZA",
+        "description": "Administración funcional de Moodle y transformación de manuales técnicos en cursos e-learning.",
+        "inLanguage": "es-ES",
+        "publisher": {
+          "@id": "https://jotaiza.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://jotaiza.com/#organization",
+        "name": "JOTAIZA",
+        "alternateName": "JOTAIZA — Estudio Técnico E-learning & LMS",
+        "url": "https://jotaiza.com/",
+        "logo": "https://jotaiza.com/assets/logo.svg",
+        "email": "contacto@jotaiza.com",
+        "description": "Servicios profesionales de administración funcional y operativa de plataformas Moodle y transformación didáctica de manuales técnicos en cursos e-learning para academias, centros de formación y empresas en España.",
+        "founder": {
+          "@id": "https://jotaiza.com/#person"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Barcelona"
+          },
+          {
+            "@type": "Country",
+            "name": "España"
+          }
+        ],
+        "knowsAbout": [
+          "Moodle",
+          "Administración de plataformas LMS",
+          "E-learning",
+          "Diseño instruccional",
+          "Paquetes SCORM",
+          "Formación online"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servicios de e-learning y gestión Moodle",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "@id": "https://jotaiza.com/#servicio-moodle",
+                "name": "Administración funcional de Moodle",
+                "url": "https://jotaiza.com/#servicio-moodle",
+                "provider": {
+                  "@id": "https://jotaiza.com/#organization"
+                },
+                "areaServed": {
+                  "@type": "Country",
+                  "name": "España"
+                },
+                "description": "Gestión operativa cotidiana de plataformas Moodle: alta y baja de usuarios, matrículas y cohortes, roles y permisos, configuración de cursos, seguimiento, informes, calificaciones, certificados y soporte funcional."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "@id": "https://jotaiza.com/#servicio-transformacion",
+                "name": "Transformación de manuales en cursos e-learning",
+                "url": "https://jotaiza.com/#servicio-transformacion",
+                "provider": {
+                  "@id": "https://jotaiza.com/#organization"
+                },
+                "areaServed": {
+                  "@type": "Country",
+                  "name": "España"
+                },
+                "description": "Transformación didáctica de manuales, procedimientos y documentos técnicos en cursos e-learning estructurados y paquetes SCORM compatibles con Moodle y otros LMS."
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://jotaiza.com/#person",
+        "name": "Juan Carlos Otaiza",
+        "jobTitle": "Especialista en administración de Moodle y desarrollo de contenidos formativos",
+        "description": "Ingeniero químico y formador. Trabajo desde 2016 con Moodle y plataformas e-learning combinando organización técnica y práctica docente.",
+        "url": "https://jotaiza.com/#sobre-mi",
+        "worksFor": {
+          "@id": "https://jotaiza.com/#organization"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
